@@ -1,0 +1,6 @@
+.vercel
+_deploy_payload.json
+_mcp_deploy.json
+_vercel_files_b64.json
+_v.json
+node_modules
